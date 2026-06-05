@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Watmeln Translator Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🍉 Watmeln Translator Pro</h1>
+
+<textarea id="input" placeholder="Enter text..."></textarea>
+
+<div class="toolbar">
+<button onclick="translateReadable()">English → Watameln</button>
+<button onclick="translateFull()">English → Watmeln</button>
+<button onclick="translateReverse()">Watmeln → English</button>
+<button onclick="copyOutput()">Copy</button>
+</div>
+
+<textarea id="output" readonly></textarea>
+
+<h2>Custom Dictionary</h2>
+<input id="eng" placeholder="English">
+<input id="readable" placeholder="Watameln">
+<input id="full" placeholder="Watmeln">
+<button onclick="saveWord()">Save Word</button>
+
+<h2>Import Dictionary JSON</h2>
+<input type="file" id="jsonFile">
+
+<script src="dictionary.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
